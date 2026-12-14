@@ -1,0 +1,118 @@
+# ───────── Python ─────────
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.nbi
+*.nbc
+*.egg-info/
+build/
+dist/
+.eggs/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# Jupyter / scratch
+.ipynb_checkpoints/
+scratch/
+
+# ───────── Secrets / local config ─────────
+.env
+.env.*
+!.env.example
+*.local
+
+# ───────── TerraGen runtime data ─────────
+# Local dev projects (project.gpkg, rasters/, cache/, exports/)
+/projects/
+/sandbox/
+/out/
+
+# Geodata (large, regenerable)
+*.gpkg
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+*.tif
+*.tiff
+*.mbtiles
+*.pmtiles
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.sbn
+*.sbx
+*.gdb/
+*.aux.xml
+*.ovr
+*.kmz
+
+# Small test fixtures are allowed
+!tests/data/
+!tests/data/**
+
+# ───────── Tauri / Rust ─────────
+ui/src-tauri/target/
+ui/src-tauri/gen/
+**/target/
+# Cargo.lock for src-tauri IS committed (application, not library)
+
+# ───────── Node / React ─────────
+node_modules/
+ui/dist/
+ui/.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# package-lock.json / pnpm-lock.yaml ARE committed
+
+# ───────── Packaging (installer, NFR-5) ─────────
+*.msi
+*.exe
+*.nsis
+/installer/build/
+/python-runtime/
+
+# ───────── Logs / temp ─────────
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# ───────── Editors ─────────
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+*.code-workspace
+
+# ───────── OS (Windows) ─────────
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
